@@ -2,7 +2,7 @@
 
 This repository contains the code used in the study "Comprehensive overview of genetic overlap between brain measures and intelligence". Two main dependencies are GenomicSEM and the ENIGMA toolbox
 
-To install GenomicSEM refer to the (maintained repository)[https://github.com/GenomicSEM/GenomicSEM]
+To install GenomicSEM refer to the [maintained repository](https://github.com/GenomicSEM/GenomicSEM)
 To install The enigma toolbox refer to the [readthedocs](https://enigma-toolbox.readthedocs.io/en/latest/), please note that the plotting software uses a render on the background which may not work on a HPC.
 
 Scripts included in this repository are:
